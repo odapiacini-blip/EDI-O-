@@ -1,0 +1,34 @@
+{
+ "_sobre": "Modelo de reel de roteiro, com as falas do post de 9 de dezembro de 2026 ('O caminho do recurso em Brasília'). Os tempos sao de exemplo: troque pelos da gravacao real (rascunho.py gera os de verdade) e confira cada texto contra o roteiro aprovado.",
+ "formato": "reel",
+ "saida": "caminho-do-recurso.mp4",
+ "pasta_midia": "midia/caminho-do-recurso",
+ "alvo_lufs": -13.4,
+ "clipes": {
+  "a": {"arquivo": "gravacao.mov", "ganho_db": 0}
+ },
+ "planos": {
+  "medio": {"zoom": 1.0, "centro_x": 0.5, "topo_y": 0.0},
+  "close": {"zoom": 1.3, "centro_x": 0.5, "topo_y": 0.06}
+ },
+ "gancho": {"texto": "Seu recurso foi admitido|no tribunal de origem.|*E agora?*", "ate": 3.4, "posicao": "peito"},
+ "segmentos": [
+  {"clipe": "a", "ini": 1.20, "fim": 4.50, "plano": "medio",
+   "_fala": "Seu recurso foi admitido no tribunal de origem. E agora?",
+   "legendas": [[1.25, 2.30, "Seu recurso foi admitido"], [2.30, 3.30, "no tribunal de origem."], [3.30, 4.40, "E agora?"]]},
+  {"clipe": "a", "ini": 5.10, "fim": 15.60, "plano": "close",
+   "_fala": "Ele é remetido a Brasília. No STJ, ele é distribuído a um ministro relator, que faz um novo exame de admissibilidade antes de qualquer decisão sobre o mérito.",
+   "rotulos": [[10.20, 13.80, "Exame de admissibilidade"]],
+   "legendas": [[5.15, 6.60, "Ele é remetido a Brasília."], [6.90, 8.10, "No STJ, ele é distribuído"], [8.10, 9.40, "a um ministro relator,"],
+                [9.40, 10.60, "que faz um novo exame"], [10.60, 11.80, "de admissibilidade"], [11.80, 13.20, "antes de qualquer decisão"], [13.20, 15.50, "sobre o mérito."]]},
+  {"clipe": "a", "ini": 16.30, "fim": 33.00, "plano": "medio",
+   "_fala": "É nessa etapa que fazem diferença o memorial, que é o documento curto que o gabinete lê antes de decidir, a conversa com o ministro relator e o acompanhamento da pauta. E é a etapa que quem está fora do DF tem mais dificuldade de acompanhar de perto.",
+   "rotulos": [[18.40, 21.60, "Memorial"]],
+   "legendas": []},
+  {"clipe": "a", "ini": 33.60, "fim": 41.80, "plano": "close",
+   "_fala": "Nós fazemos esse acompanhamento e reportamos cada movimento a você, com o documento junto. O cliente continua sendo seu.",
+   "legendas": []}
+ ],
+ "cartela_final": {"duracao": 2.5},
+ "legenda_post": "O caminho entre a admissão na origem e o julgamento em Brasília tem etapas próprias, e é nelas que o recurso se perde sem fazer barulho. Neste perfil, vamos mostrar esse caminho etapa por etapa, toda semana. Conteúdo informativo."
+}

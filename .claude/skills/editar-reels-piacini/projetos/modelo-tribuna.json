@@ -1,0 +1,16 @@
+{
+ "_sobre": "Modelo de corte de sustentacao oral (4:5). So edite depois de confirmar com o advogado cada trava da secao 6 das diretrizes: caso encerrado, nada que identifique, autorizacao do cliente quando preciso, magistrado nao exposto, sem placar, uso da gravacao permitido. Titulo e falas abaixo sao exemplo.",
+ "formato": "tribuna",
+ "saida": "tribuna.mp4",
+ "pasta_midia": "midia/tribuna",
+ "alvo_lufs": -13.4,
+ "clipes": {
+  "s": {"arquivo": "sessao.mp4", "ganho_db": 0}
+ },
+ "tribuna": {"kicker": "Tribuna · Processo Civil", "titulo": "O fundamento autônomo que o recurso não atacou", "abertura": 2},
+ "segmentos": [
+  {"clipe": "s", "ini": 0.0, "fim": 6.0,
+   "legendas": [[0.2, 1.6, "O acórdão se sustenta"], [1.6, 3.0, "em dois fundamentos autônomos,"], [3.0, 4.4, "e o recurso enfrentou"], [4.4, 5.8, "apenas um deles."]]}
+ ],
+ "cartela_final": {"duracao": 2}
+}

@@ -1,0 +1,25 @@
+{
+ "_sobre": "Correcoes aplicadas a transcricao antes de virar legenda. Chave: expressao regular (sem diferenciar maiusculas). Valor: a grafia certa. Acrescente aqui todo termo que a transcricao errar duas vezes.",
+ "vocabulario": "Recurso Especial, REsp, AREsp, agravo interno, agravo em recurso especial, STJ, STF, TRF1, TNU, prequestionamento, embargos de declaração, cotejo analítico, paradigma, Súmula 7, Súmula 83, Súmula 211, Súmula 283, admissibilidade, relevância, memorial, sustentação oral, ministro relator, gabinete, acórdão, tempestividade, preparo, art. 1.022 do CPC, art. 1.025, art. 1.030, art. 1.035-A, RISTJ, Brasília, Piacini",
+ "correcoes": {
+  "\\bresp\\b": "REsp",
+  "\\ba ?resp\\b": "AREsp",
+  "\\bstj\\b": "STJ",
+  "\\bstf\\b": "STF",
+  "\\btrf ?(1|um)\\b": "TRF1",
+  "\\btnu\\b": "TNU",
+  "\\bcpc\\b": "CPC",
+  "\\bristj\\b": "RISTJ",
+  "\\bpr[eé][ -]questionamento\\b": "prequestionamento",
+  "\\bpr[eé][ -]questionad([oa]s?)\\b": "prequestionad\\1",
+  "\\bs[uú]mula (sete|7)\\b": "Súmula 7",
+  "\\bs[uú]mula (oitenta e tr[eê]s|83)\\b": "Súmula 83",
+  "\\bs[uú]mula (duzentos e onze|211)\\b": "Súmula 211",
+  "\\bs[uú]mula (duzentos e oitenta e tr[eê]s|283)\\b": "Súmula 283",
+  "\\bcotejo anal[ií]tico\\b": "cotejo analítico",
+  "\\bpiac[ie]n[ie]\\b": "Piacini",
+  "\\bbras[ií]lia\\b": "Brasília",
+  "\\brecurso especial\\b": "recurso especial",
+  "\\bartigo (\\d)": "art. \\1"
+ }
+}

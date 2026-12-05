@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia de Reels Piacini Advocacia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: coluna única de leitura, com fileiras de quadros 9:16 que rolam de lado no celular. Identidade da casa: navy, marfim, ouro, EB Garamond e Inter. */
+:root{
+  --fundo:#F7F5EF; --papel:#FFFFFF; --tinta:#16203A; --suave:#56607A; --linha:#DDD9CC;
+  --navy:#001A4D; --navy2:#002569; --ouro:#A8853A; --ouro-claro:#CFAD63; --alerta:#9A2B2B;
+  --titulo:"EB Garamond", Georgia, "Times New Roman", serif;
+  --corpo:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){ --fundo:#070E22; --papel:#0E1833; --tinta:#ECE9DF; --suave:#A3ADC8; --linha:#24305A; --ouro:#CFAD63; --alerta:#E08A8A; color-scheme:dark; }
+}
+:root[data-theme="dark"]{ --fundo:#070E22; --papel:#0E1833; --tinta:#ECE9DF; --suave:#A3ADC8; --linha:#24305A; --ouro:#CFAD63; --alerta:#E08A8A; color-scheme:dark; }
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fundo);color:var(--tinta);font-family:var(--corpo);font-size:16px;line-height:1.6}
+.topo{background:linear-gradient(160deg,var(--navy2),var(--navy) 50%,#001238);color:#F7F5EF;padding:44px 20px 36px}
+.topo .dentro,main{max-width:760px;margin:0 auto}
+.kicker{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#93A3C8;font-weight:600;display:flex;align-items:center;gap:12px}
+.ponto{width:11px;height:11px;background:var(--ouro-claro);transform:rotate(45deg);flex:none}
+h1{font-family:var(--titulo);font-weight:500;font-size:clamp(34px,7vw,50px);line-height:1.08;margin:18px 0 12px;text-wrap:balance}
+.topo p{color:#C9D2E8;max-width:60ch;margin:0}
+.estado{margin-top:22px;border-left:3px solid var(--ouro-claro);padding:4px 0 4px 14px;font-size:14px;color:#DDE3F2}
+main{padding:8px 20px 72px}
+section{padding-top:40px}
+h2{font-family:var(--titulo);font-weight:500;font-size:30px;line-height:1.15;margin:0 0 6px;text-wrap:balance}
+h3{font-size:15px;font-weight:700;margin:26px 0 6px}
+.sub{color:var(--suave);margin:0 0 18px;max-width:65ch}
+p{max-width:65ch}
+.quadros{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 12px;margin:0 -20px;padding-left:20px;padding-right:20px}
+.quadros figure{flex:0 0 auto;width:min(58vw,230px);margin:0;scroll-snap-align:start}
+.quadros img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--linha)}
+.quadros.largo figure{width:min(70vw,290px)}
+figcaption{font-size:13px;color:var(--suave);margin-top:8px;line-height:1.45}
+figcaption b{color:var(--tinta);display:block;font-weight:600}
+.nota{font-size:13px;color:var(--suave)}
+ul.regras{list-style:none;margin:0;padding:0;border-top:1px solid var(--linha)}
+ul.regras li{padding:13px 0;border-bottom:1px solid var(--linha);display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:start}
+ul.regras b{font-weight:600}
+ul.regras span.t{grid-column:1}
+.o{font-size:11px;font-weight:700;letter-spacing:.06em;border:1px solid var(--linha);border-radius:999px;padding:2px 9px;white-space:nowrap;color:var(--suave);background:var(--papel)}
+.o.p{border-color:var(--ouro);color:var(--ouro)}
+.legenda-origem{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--suave);margin:14px 0 0}
+.legenda-origem span{display:inline-flex;gap:7px;align-items:center}
+.tabela{overflow-x:auto;border:1px solid var(--linha);border-radius:10px;background:var(--papel)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--linha);vertical-align:top}
+th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--suave);font-weight:600}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;white-space:nowrap}
+.travas{background:var(--papel);border:1px solid var(--linha);border-left:4px solid var(--alerta);border-radius:10px;padding:6px 18px}
+.travas li{margin:10px 0}
+.duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.cartao{background:var(--papel);border:1px solid var(--linha);border-radius:10px;padding:16px 18px}
+.cartao h3{margin-top:0}
+.cartao ul,.cartao ol{margin:0;padding-left:20px}
+.cartao li{margin:6px 0}
+ol.fluxo{counter-reset:p;list-style:none;padding:0;margin:0}
+ol.fluxo li{counter-increment:p;position:relative;padding:12px 0 12px 46px;border-bottom:1px solid var(--linha)}
+ol.fluxo li::before{content:counter(p);position:absolute;left:0;top:10px;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#F7F5EF;font-weight:700;font-size:14px;display:grid;place-items:center;font-variant-numeric:tabular-nums}
+.zona{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:20px;align-items:start}
+.zona img{width:100%;height:auto;border-radius:10px;border:1px solid var(--linha)}
+@media (max-width:520px){.zona{grid-template-columns:1fr}.zona img{max-width:240px}}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--linha);font-size:13px;color:var(--suave)}
+</style>
+</head>
+<body>
+<header class="topo"><div class="dentro">
+  <div class="kicker"><span class="ponto"></span>Piacini Advogados Associados</div>
+  <h1>Guia de edição dos Reels</h1>
+  <p>Como um vídeo do @piaciniadvocacia sai do material bruto até o arquivo pronto para a revisão do escritório. Vale para quem grava, para quem edita e para quem aprova.</p>
+  <div class="estado">Versão 1, de 5 de dezembro de 2026. Reúne o roteiro de retomada de dezembro, as regras de vídeo que o escritório já tinha fixado e algumas propostas novas, marcadas como tal, que esperam o primeiro vídeo real para serem aprovadas ou trocadas.</div>
+</div></header>
+<main>
+
+<section id="como-fica">
+  <h2>Como o vídeo fica</h2>
+  <p class="sub">Quatro momentos de um reel de roteiro, com as falas do post de 9 de dezembro. São quadros de demonstração gerados pela própria ferramenta de edição, com uma figura desenhada no lugar da pessoa.</p>
+  <div class="quadros">
+    <figure><img src="img/gancho.jpg" alt="Primeiro quadro com a frase de gancho escrita em uma placa azul-marinho na altura do peito" width="540" height="960"><figcaption><b>Gancho, 0 a 3 s</b>A primeira frase do roteiro já está escrita no primeiro quadro. Sem vinheta e sem logotipo.</figcaption></figure>
+    <figure><img src="img/close-rotulo.jpg" alt="Plano fechado com rótulo técnico Exame de admissibilidade acima da legenda" width="540" height="960"><figcaption><b>Close e rótulo técnico</b>O plano fecha quando a ideia muda. O rótulo nomeia a etapa ou o dispositivo citado.</figcaption></figure>
+    <figure><img src="img/legenda.jpg" alt="Plano médio com legenda branca na parte de baixo" width="540" height="960"><figcaption><b>Legenda da casa</b>Branca, com contorno, até cinco palavras, sempre no mesmo lugar.</figcaption></figure>
+    <figure><img src="img/cartela-final.jpg" alt="Cartela final azul-marinho com o nome do escritório, aviso informativo e site" width="540" height="960"><figcaption><b>Cartela final, 2,5 s</b>A marca aparece só aqui, com o aviso informativo e o site.</figcaption></figure>
+  </div>
+  <p class="nota">Deslize para ver os quatro. A cartela mostra o nome composto na tipografia da casa; o logotipo oficial entra assim que o arquivo em alta resolução for enviado.</p>
+</section>
+
+<section id="padrao">
+  <h2>Padrão fixo de todo reel</h2>
+  <p class="sub">Cada regra traz a sua origem.</p>
+  <ul class="regras">
+    <li><span class="t"><b>1080 × 1920, cor normal, sem música.</b> De 45 a 60 segundos no reel de roteiro; 30 nos reels de um erro só e de bastidor.</span><span class="o">Roteiro</span></li>
+    <li><span class="t"><b>Rosto e gancho no primeiro quadro.</b> O problema entra nos três primeiros segundos, sem apresentação pessoal.</span><span class="o">Roteiro</span></li>
+    <li><span class="t"><b>Legenda queimada do começo ao fim.</b> Muita gente assiste sem som.</span><span class="o">Roteiro</span></li>
+    <li><span class="t"><b>Só imagem real.</b> O escritório, a equipe, Brasília. Nenhuma imagem gerada como se fosse foto de tribunal, nenhuma encenação.</span><span class="o">Roteiro</span></li>
+    <li><span class="t"><b>Um take, dois planos.</b> Grava-se em 4K; o plano médio e o close saem da mesma gravação.</span><span class="o">Casa</span></li>
+    <li><span class="t"><b>Marca só na cartela final,</b> com o aviso “Conteúdo informativo. Não substitui a análise do caso concreto.”</span><span class="o">Casa</span></li>
+    <li><span class="t"><b>Nada vai ao ar sem a revisão do escritório.</b> Mudou depois de aprovado, aprova de novo.</span><span class="o">Roteiro</span></li>
+  </ul>
+  <div class="legenda-origem">
+    <span><span class="o">Roteiro</span> roteiro de retomada, dezembro de 2026</span>
+    <span><span class="o">Casa</span> regra já fixada pelo escritório</span>
+    <span><span class="o p">Proposta</span> nova nesta versão, a aprovar</span>
+  </div>
+</section>
+
+<section id="texto">
+  <h2>Texto na tela</h2>
+  <p class="sub">Duas fontes, EB Garamond e Inter, e a paleta da casa: azul-marinho, marfim e ouro. Além da legenda, um elemento de texto por vez.</p>
+  <div class="tabela"><table>
+    <thead><tr><th>Elemento</th><th>Como é</th><th>Quando</th><th>Origem</th></tr></thead>
+    <tbody>
+      <tr><td>Gancho</td><td>Placa azul-marinho com fio de ouro, letra serifada marfim, na altura do peito. A última linha pode vir em itálico e ouro.</td><td>Do primeiro quadro até o fim da frase, cerca de 3 s, nunca mais de 4,5 s. A legenda dessa frase não aparece junto.</td><td><span class="o">Roteiro</span> <span class="o p">Proposta</span></td></tr>
+      <tr><td>Legenda</td><td>Inter em negrito, branca, contorno preto fino e sombra. Até 5 palavras, até duas linhas de 30 caracteres. Sem caixa alta, sem cor, sem palavra saltitante, sem emoji.</td><td>Troca a cada 1 a 1,5 s. Um vídeo de 60 s rende de 40 a 60 cartelas. Mesma posição em todos os planos.</td><td><span class="o">Casa</span></td></tr>
+      <tr><td>Rótulo técnico</td><td>Etiqueta pequena azul-marinho, em caixa alta, com o Ponto Piacini em ouro, à esquerda, acima da legenda.</td><td>Quando a fala cita súmula, dispositivo ou etapa. De 2,5 a 4 s, um por vez, no máximo um a cada 8 a 10 s.</td><td><span class="o p">Proposta</span></td></tr>
+      <tr><td>Cartela final</td><td>Fundo azul-marinho em gradiente, marca, aviso informativo, piacini.adv.br. Uma linha opcional remete ao guia do link da bio.</td><td>2,5 s, logo depois da última palavra.</td><td><span class="o">Casa</span></td></tr>
+    </tbody>
+  </table></div>
+  <h3>A legenda escreve o termo técnico certo</h3>
+  <p>A transcrição automática acerta o tempo e erra o texto. Toda cartela é lida e conferida contra o roteiro: REsp, AREsp, prequestionamento, número de súmula, de artigo e de parágrafo, prazo, e a diferença entre admitido e inadmitido. Para um público de advogados, um artigo trocado na legenda custa mais que um vídeo sem legenda.</p>
+</section>
+
+<section id="montagem">
+  <h2>Montagem e som</h2>
+  <div class="duas">
+    <div class="cartao"><h3>Imagem</h3><ul>
+      <li>Corte seco, sempre. Sem transição animada e sem zoom rápido.</li>
+      <li>O plano muda entre médio e close na virada de frase, nunca no meio dela.</li>
+      <li>Nenhum plano parado por mais de 10 s, nenhuma troca com menos de 3 s.</li>
+      <li>Saem respiros, tropeços e tomadas repetidas. A pausa de ênfase pode ficar.</li>
+      <li>O vídeo termina na última palavra e corta para a cartela.</li>
+      <li>Nada de borrar ou retocar imagem. Problema de gravação se resolve regravando.</li>
+    </ul></div>
+    <div class="cartao"><h3>Som</h3><ul>
+      <li>Só a voz. Sem música e sem efeito sonoro.</li>
+      <li>Voz limpa e no volume padrão das redes, numa faixa contínua.</li>
+      <li>A edição não reescreve a fala. Se um número, um prazo ou um dispositivo saiu diferente do roteiro, o trecho é regravado.</li>
+      <li>Quem edita mede o som, mas não escuta. Alguém do escritório assiste com som antes de publicar.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="zona">
+  <h2>Onde o texto pode ficar</h2>
+  <div class="zona">
+    <img src="img/zona-segura.jpg" alt="Quadro de demonstração com as faixas cobertas pela tela do Instagram marcadas em vermelho" width="540" height="960">
+    <div>
+      <p>Em vermelho, o que a tela do Instagram cobre: o topo, a base com o nome do perfil e a legenda do post, e a coluna de botões à direita. O contorno amarelo é o recorte que aparece na grade do perfil.</p>
+      <p>A base da legenda fica a 300 px do fim do quadro, medida que o escritório já usava. Rótulo e gancho ficam acima dela, à esquerda, fora dos botões. A ferramenta de conferência gera esta imagem para cada vídeo antes da entrega.</p>
+    </div>
+  </div>
+</section>
+
+<section id="conformidade">
+  <h2>Travas de conformidade</h2>
+  <p class="sub">Provimento n. 205/2021 do Conselho Federal da OAB. Valem para a fala, o gancho, os rótulos, a cartela, a capa e a legenda do post. A ferramenta aponta os casos óbvios; quem decide é o advogado.</p>
+  <ul class="travas">
+    <li><b>Sem promessa de resultado.</b> Nada de “garanta a admissão” ou percentual de êxito.</li>
+    <li><b>Sem placar.</b> Nada de “ganhamos” ou “vitória”, inclusive na capa. O que se mostra é método.</li>
+    <li><b>Sem caso identificável.</b> Sem parte, número de processo de cliente, valor ou data que identifique. Exemplo é hipotético e dito como exemplo.</li>
+    <li><b>Sem captação direta.</b> A chamada é informativa: salvar, acessar o guia pelo link da bio, acompanhar a série.</li>
+    <li><b>Sem sugerir acesso privilegiado.</b> Presença em Brasília é acompanhamento processual, nunca influência sobre julgador.</li>
+    <li><b>Sem expor terceiros.</b> Não se filmam sessões, servidores, magistrados nem documentos.</li>
+    <li><b>Legenda do post</b> é a do roteiro aprovado, com o aviso informativo, no máximo um emoji e de três a cinco hashtags de nicho.</li>
+  </ul>
+</section>
+
+<section id="tribuna">
+  <h2>Corte de sustentação oral</h2>
+  <p class="sub">Formato próprio, em 4:5. A gravação da sessão entra inteira na moldura da casa, sem recorte para vertical, com o ponto técnico em uma linha e legenda obrigatória. De 45 a 75 segundos, um argumento só.</p>
+  <div class="quadros largo">
+    <figure><img src="img/tribuna-abertura.jpg" alt="Cartela de abertura azul-marinho com o ponto técnico" width="540" height="675"><figcaption><b>Abertura, 2 s</b>O ponto técnico, sem nome de caso.</figcaption></figure>
+    <figure><img src="img/tribuna-corte.jpg" alt="Moldura azul-marinho com a janela do vídeo da sessão, título acima e legenda abaixo" width="540" height="675"><figcaption><b>O corte</b>Título em cima, vídeo ao centro, legenda embaixo. A imagem aqui é um desenho de demonstração.</figcaption></figure>
+  </div>
+  <h3>Só se edita com todas estas confirmações do advogado</h3>
+  <ul class="travas">
+    <li>O caso está encerrado.</li>
+    <li>Nada no trecho identifica o caso; se a legenda da sessão aparece, o trecho é descartado ou coberto.</li>
+    <li>Há autorização escrita do cliente quando existe chance de reidentificação.</li>
+    <li>Nenhum magistrado é nomeado, citado ou posto em destaque. O corte é da fala do advogado.</li>
+    <li>Não há resultado anunciado, nem na capa nem no título.</li>
+    <li>O uso da gravação do canal oficial foi verificado.</li>
+  </ul>
+</section>
+
+<section id="receitas">
+  <h2>Receitas por tipo de vídeo</h2>
+  <div class="tabela"><table>
+    <thead><tr><th>Tipo</th><th>Duração</th><th>Estrutura</th></tr></thead>
+    <tbody>
+      <tr><td>Reel de roteiro</td><td>45 a 60 s</td><td>Gancho escrito, duas ou três falas com troca de plano e rótulo no termo citado, fecho que aponta ação, cartela final. É o formato de 9 e 16 de dezembro.</td></tr>
+      <tr><td>Um erro por reel</td><td>30 s</td><td>O erro no gancho, por que acontece, a correção com o dispositivo em rótulo, convite para salvar.</td></tr>
+      <tr><td>Pergunta de colega</td><td>45 s</td><td>A pergunta escrita no gancho, sem identificar quem perguntou, resposta em blocos, limite do conteúdo no fecho.</td></tr>
+      <tr><td>Bastidor de Brasília</td><td>30 s</td><td>De 8 a 12 planos curtos de material próprio com narração em voz e legenda. Sem sessões, servidores ou documentos.</td></tr>
+      <tr><td>Corte de sustentação</td><td>45 a 75 s</td><td>Abertura de 2 s, corte na moldura, cartela final. Até dois por mês.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="gravacao">
+  <h2>Para quem grava</h2>
+  <div class="duas">
+    <div class="cartao"><h3>Antes</h3><ul>
+      <li>Celular em pé, câmera traseira, na altura dos olhos, no tripé.</li>
+      <li>Gravar em 4K, com “Vídeo HDR” desligado.</li>
+      <li>Luz de janela à frente. Fundo real: o escritório ou Brasília.</li>
+      <li>Microfone de lapela e um take de teste.</li>
+      <li>Nada de documento, tela ou pasta de cliente no quadro.</li>
+    </ul></div>
+    <div class="cartao"><h3>Durante</h3><ul>
+      <li>Enquadrar da cintura para cima, com folga acima da cabeça.</li>
+      <li>Dois segundos de silêncio antes e depois de cada fala.</li>
+      <li>Errou, respira e repete a frase inteira.</li>
+      <li>Falar o roteiro, não ler. Números e artigos, devagar.</li>
+      <li>Gravar o lote numa sessão e trocar a camisa entre os vídeos.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="fluxo">
+  <h2>Do bruto ao aprovado</h2>
+  <ol class="fluxo">
+    <li><b>Material e roteiro.</b> A gravação chega junto com o roteiro aprovado, que manda na ordem das falas, no gancho e na legenda do post.</li>
+    <li><b>Leitura.</b> O editor olha os quadros e transcreve a fala com o tempo de cada palavra.</li>
+    <li><b>Rascunho.</b> Saem as pausas, os planos se alternam, a legenda é repartida.</li>
+    <li><b>Cortes e texto.</b> Fica a melhor tomada de cada fala; gancho, rótulos e cada cartela são conferidos contra o roteiro.</li>
+    <li><b>Montagem e conferência.</b> Zona segura, volume, cadência da legenda e travas de conformidade.</li>
+    <li><b>Entrega para revisão.</b> O vídeo chega com o relato do que foi feito, do que não pôde ser verificado e do que o advogado precisa conferir.</li>
+    <li><b>Aprovação e publicação.</b> Publica-se exatamente o que foi aprovado.</li>
+  </ol>
+</section>
+
+<section id="em-aberto">
+  <h2>Para decidir no primeiro vídeo real</h2>
+  <p class="sub">Estas escolhas são propostas. Nenhuma gravação do escritório passou por esta edição ainda.</p>
+  <ul class="regras">
+    <li><span class="t"><b>Posição do gancho:</b> na altura do peito, como aqui, ou acima da cabeça.</span><span class="o p">Proposta</span></li>
+    <li><span class="t"><b>Rótulo técnico:</b> usar, e com que frequência.</span><span class="o p">Proposta</span></li>
+    <li><span class="t"><b>Tamanho da legenda</b> sobre terno escuro e sobre camisa clara.</span><span class="o p">Proposta</span></li>
+    <li><span class="t"><b>Cartela final:</b> duração e a linha opcional sobre o guia.</span><span class="o p">Proposta</span></li>
+    <li><span class="t"><b>Logotipo em alta resolução,</b> em versão clara, para a cartela.</span><span class="o">Pendente</span></li>
+    <li><span class="t"><b>Tema do vídeo:</b> o roteiro de dezembro trata a etapa em abstrato; a regra anterior da casa ancora cada vídeo em caso real em curso. É decisão de roteiro.</span><span class="o">Pendente</span></li>
+  </ul>
+</section>
+
+<footer>Piacini Advogados Associados · Brasília, DF · Guia interno de edição, versão 1. Conteúdo de demonstração; nenhum quadro desta página é de vídeo publicado.</footer>
+</main>
+</body>
+</html>
